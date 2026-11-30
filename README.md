@@ -1,21 +1,14 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="{{NAME}} — {{ROLE}}" />
+  <img src="./assets/banner.svg" width="100%" alt="vetmodev — Software Engineer" />
 </div>
 
-<h3 align="center">{{TAGLINE}}</h3>
-
-<p align="center">
-  <a href="{{SITE}}"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="mailto:{{EMAIL}}"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="{{LINKEDIN}}"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="{{TELEGRAM}}"><b>Telegram</b></a>
-</p>
+<h3 align="center">I build backend systems that stay up.</h3>
 
 ---
 
-I'm {{NAME}}, a {{ROLE}} based in {{CITY}}. I build backend systems and developer tools, and I care about the parts nobody demos: failure modes, latency budgets, and code a stranger can read at 3 a.m.
+I'm vetmodev, a software engineer. I build backend systems and developer tools, and I care about the parts nobody demos: failure modes, latency budgets, and code that a stranger can read at 3 a.m.
 
-I'd rather ship one system that survives real traffic than ten that look good in a demo. Everything below is built, measured, and running.
+I'd rather ship one system that survives real traffic than ten that look good in a demo.
 
 ## Stack
 
@@ -42,16 +35,6 @@ I'd rather ship one system that survives real traffic than ten that look good in
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## Selected work
-
-<!-- Replace these three with your strongest repositories. One line each: what it does, the constraint that made it hard, the number that proves it works. Delete anything you can't defend in an interview. -->
-
-- **[{{P1}}]({{P1_URL}})** — {{P1_DESC}}
-- **[{{P2}}]({{P2_URL}})** — {{P2_DESC}}
-- **[{{P3}}]({{P3_URL}})** — {{P3_DESC}}
-
-The rest of my work lives in the pinned repositories below and in the commit graph.
-
 ## How I work
 
 - **Design for failure first.** Retries, timeouts, and rollback paths get written before the happy path. Every service I ship has a runbook that a stranger can follow at 3 a.m.
@@ -62,22 +45,24 @@ The rest of my work lives in the pinned repositories below and in the commit gra
 ## Signal
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username={{HANDLE}}&show_icons=true&count_private=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username={{HANDLE}}&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vetmodev&show_icons=true&count_private=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vetmodev&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top languages" />
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user={{HANDLE}}&hide_border=true&theme=transparent" height="170" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=vetmodev&hide_border=true&theme=transparent" height="170" alt="Contribution streak" />
 </p>
-
-## Currently
-
-- **Building** — {{NOW_BUILDING}}
-- **Learning** — {{NOW_LEARNING}}
-- **Reading** — {{NOW_READING}}
 
 ---
 
 <p align="center">
-  <sub>The fastest way to reach me is email. I answer every serious message within a day.</sub>
+  <sub>More repositories land here as they ship. The pinned ones are the receipts.</sub>
 </p>
+
+<!--
+  Шаблон секции проектов — раскомментируй, когда появятся репозитории:
+
+  ## Selected work
+
+  - **[project-name](https://github.com/vetmodev/project-name)** — что делает, чем было сложно, цифра.
+-->
