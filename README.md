@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="vetmodev — Software Engineer" />
+  <img src="./assets/profile-banner-2.svg" width="100%" alt="vetmodev — Software Engineer" />
 </div>
 
 <h3 align="center">I build backend systems that stay up.</h3>
@@ -12,7 +12,12 @@ I'd rather ship one system that survives real traffic than ten that look good in
 
 ## Selected work
 
-- **[sluice](https://github.com/vetmodev/sluice)** — a dependency-free HTTP load balancer in Go. Least-connections selection that never locks, active health checks, retries that refuse to duplicate a `POST`, replay-safe request bodies, Prometheus metrics, graceful shutdown. Stdlib only, tests and CI included.
+- **[sluice](https://github.com/vetmodev/sluice)** — dependency-free HTTP load balancer in Go: least-connections selection that never locks, active health checks, retries that refuse to duplicate a `POST`, Prometheus metrics, graceful shutdown.
+- **[quarry](https://github.com/vetmodev/quarry)** — append-only write-ahead log in Go: CRC-32C framing, segment rotation, torn-tail recovery that tells the truth about what survived a crash.
+- **[funnel](https://github.com/vetmodev/funnel)** — token bucket rate limiting for sync and async Python, no runtime dependencies, deterministic tests via an injectable clock.
+- **[latch](https://github.com/vetmodev/latch)** — lock-free single-producer/single-consumer ring buffer for the JVM, verified with a 200k-element concurrent transfer.
+- **[bytepool](https://github.com/vetmodev/bytepool)** — bump allocator in C with overflow-safe alignment arithmetic and a sanitizer-clean test suite.
+- **[spine](https://github.com/vetmodev/spine)** — header-only SPSC queue for C++20: cache-line padded, allocation-free, correct by the memory model.
 
 ## Stack
 
@@ -21,8 +26,10 @@ I'd rather ship one system that survives real traffic than ten that look good in
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 **Backend**
 
@@ -60,13 +67,5 @@ I'd rather ship one system that survives real traffic than ten that look good in
 ---
 
 <p align="center">
-  <sub>More repositories land here as they ship. The pinned ones are the receipts.</sub>
+  <sub>Every repository above has tests, CI, and a README that says what it does not do.</sub>
 </p>
-
-<!--
-  Шаблон секции проектов — раскомментируй, когда появятся репозитории:
-
-  ## Selected work
-
-  - **[project-name](https://github.com/vetmodev/project-name)** — что делает, чем было сложно, цифра.
--->
