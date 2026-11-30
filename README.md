@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg?v=2" width="100%" alt="vetmodev — Software Engineer" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="vetmodev — Software Engineer" />
 </div>
 
 <h3 align="center">I build backend systems that stay up.</h3>
