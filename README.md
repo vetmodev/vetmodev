@@ -10,6 +10,10 @@ I'm vetmodev, a software engineer. I build backend systems and developer tools, 
 
 I'd rather ship one system that survives real traffic than ten that look good in a demo.
 
+## Selected work
+
+- **[sluice](https://github.com/vetmodev/sluice)** — a dependency-free HTTP load balancer in Go. Least-connections selection that never locks, active health checks, retries that refuse to duplicate a `POST`, replay-safe request bodies, Prometheus metrics, graceful shutdown. Stdlib only, tests and CI included.
+
 ## Stack
 
 **Languages**
